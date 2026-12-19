@@ -1,0 +1,4 @@
+/twitch-chat-dump
+*.db
+*.db-wal
+*.db-shm
